@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Bootstraps a fresh Mac from this repo's macos/, zsh/, git/, nvim/, iterm2/,
+# Bootstraps a fresh Mac from this repo's macos/, zsh/, git/, nvim/, iterm2/, rex/,
 # obsidian/, omp/ directories. Safe to re-run: existing files are backed up with a
 # timestamp suffix before being overwritten, never silently clobbered.
 #
@@ -156,6 +156,35 @@ step_iterm2() {
   fi
 }
 
+rex_app_running() {
+  pgrep -x Rex >/dev/null   # ps comm shows only "Rex" on macOS, not the app path
+}
+
+step_rex() {
+  log "Rex (init.lua resume rules, Ioskeley Mono / Rosé Pine theme)"
+  backup_and_copy "$REPO_ROOT/rex/init.lua" "$HOME/.config/rex/init.lua"
+  backup_and_copy "$REPO_ROOT/rex/themes" "$HOME/.config/rex/themes"
+  if command -v rex >/dev/null 2>&1; then
+    rex config check >/dev/null || warn "rex config check reported problems — run: rex config check"
+    rex config reload >/dev/null 2>&1 || warn "no Rex server running — the config loads when it starts"
+  else
+    warn "rex not on PATH — install Rex from https://www.superlogical.com/rex, then re-run: ./install.sh rex"
+  fi
+  # The theme lives in the app's preferences, not init.lua. A running Rex app writes
+  # its old preferences back on exit, so only write them while it's closed.
+  if rex_app_running; then
+    warn "Rex app is running — theme not imported. Quit Rex (sessions keep running on the server), then from Terminal.app: ./install.sh rex"
+    return
+  fi
+  local hex
+  hex="$(jq -cj . "$REPO_ROOT/rex/custom-themes.json" | xxd -p | tr -d '\n')"
+  defaults write com.superlogical.rex Workspace.customThemes -data "$hex"
+  defaults write com.superlogical.rex Workspace.darkThemeID custom-ED4E24A2-2691-4ECB-B258-BEEDAEB25877
+  defaults write com.superlogical.rex Workspace.lightThemeID custom-03AD981B-1A53-4F94-B9FA-D4DA3081BE06
+  defaults write com.superlogical.rex Workspace.inactivePaneFadeMode both
+  echo "theme imported — launch Rex"
+}
+
 step_obsidian() {
   log "Obsidian"
   step_fonts
@@ -246,7 +275,7 @@ step_macos_defaults() {
   killall Dock >/dev/null 2>&1 || true
 }
 
-ALL_STEPS=(xcode_clt homebrew brewfile fonts zsh git nvim iterm2 obsidian omp macos_defaults)
+ALL_STEPS=(xcode_clt homebrew brewfile fonts zsh git nvim iterm2 rex obsidian omp macos_defaults)
 
 # Every MCP config omp reads (its own plus the other tools it imports from), and omp's
 # MCP settings. No step writes them; the run ends by proving that.

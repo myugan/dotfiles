@@ -12,6 +12,7 @@ Daily driver is now a Mac. See [`macos/README.md`](macos/README.md) for the full
 - [`git/`](git/) — `.gitconfig`, global gitignore
 - [`nvim/`](nvim/) — NvChad-based Neovim config
 - [`iterm2/`](iterm2/) — profile, Rosé Pine colors, fonts (Ioskeley Mono, Space Mono, JetBrains Mono Nerd Font)
+- [`rex/`](rex/) — Rex terminal: `init.lua` (resume rule for omp), Ioskeley Mono / Rosé Pine theme
 - [`obsidian/`](obsidian/) — vault settings for the Personal/Professional vaults
 - [`omp/`](omp/) — omp coding agent: config, models, theme, emphasis extension, skills
 

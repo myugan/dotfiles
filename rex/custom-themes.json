@@ -1,0 +1,348 @@
+[
+  {
+    "source": {
+      "itermFile": {
+        "fileName": "iTerm2 Ioskeley Mono.itermcolors"
+      }
+    },
+    "palette": {
+      "background": {
+        "red": 0.09803921729326245,
+        "green": 0.09019608050584793,
+        "alpha": 1,
+        "blue": 0.1411764770746231,
+        "colorSpace": "srgb"
+      },
+      "paletteOverrides": {},
+      "selectionBackground": {
+        "red": 0.16470588743686676,
+        "green": 0.1568627506494522,
+        "alpha": 1,
+        "blue": 0.21568627655506134,
+        "colorSpace": "srgb"
+      },
+      "cursorText": {
+        "red": 0.8784313797950745,
+        "green": 0.8705882430076599,
+        "alpha": 1,
+        "blue": 0.95686274766922,
+        "colorSpace": "srgb"
+      },
+      "cursor": {
+        "red": 0.3333333432674408,
+        "green": 0.3176470696926117,
+        "alpha": 1,
+        "blue": 0.4117647111415863,
+        "colorSpace": "srgb"
+      },
+      "ansi": [
+        {
+          "red": 0.14901961386203766,
+          "green": 0.13725490868091583,
+          "alpha": 1,
+          "blue": 0.22745098173618317,
+          "colorSpace": "srgb"
+        },
+        {
+          "red": 0.9215686321258545,
+          "green": 0.43529412150382996,
+          "alpha": 1,
+          "blue": 0.572549045085907,
+          "colorSpace": "srgb"
+        },
+        {
+          "red": 0.6117647290229797,
+          "green": 0.8117647171020508,
+          "alpha": 1,
+          "blue": 0.8470588326454163,
+          "colorSpace": "srgb"
+        },
+        {
+          "red": 0.9647058844566345,
+          "green": 0.7568627595901489,
+          "alpha": 1,
+          "blue": 0.46666666865348816,
+          "colorSpace": "srgb"
+        },
+        {
+          "red": 0.1921568661928177,
+          "green": 0.45490196347236633,
+          "alpha": 1,
+          "blue": 0.5607843399047852,
+          "colorSpace": "srgb"
+        },
+        {
+          "red": 0.7686274647712708,
+          "green": 0.6549019813537598,
+          "alpha": 1,
+          "blue": 0.9058823585510254,
+          "colorSpace": "srgb"
+        },
+        {
+          "red": 0.9215686321258545,
+          "green": 0.7372549176216125,
+          "alpha": 1,
+          "blue": 0.729411780834198,
+          "colorSpace": "srgb"
+        },
+        {
+          "red": 0.8784313797950745,
+          "green": 0.8705882430076599,
+          "alpha": 1,
+          "blue": 0.95686274766922,
+          "colorSpace": "srgb"
+        },
+        {
+          "alpha": 1,
+          "red": 0.4313725531101227,
+          "colorSpace": "srgb",
+          "green": 0.4156862795352936,
+          "blue": 0.5254902243614197
+        },
+        {
+          "alpha": 1,
+          "red": 0.9215686321258545,
+          "colorSpace": "srgb",
+          "green": 0.43529412150382996,
+          "blue": 0.572549045085907
+        },
+        {
+          "alpha": 1,
+          "red": 0.6117647290229797,
+          "colorSpace": "srgb",
+          "green": 0.8117647171020508,
+          "blue": 0.8470588326454163
+        },
+        {
+          "alpha": 1,
+          "red": 0.9647058844566345,
+          "colorSpace": "srgb",
+          "green": 0.7568627595901489,
+          "blue": 0.46666666865348816
+        },
+        {
+          "alpha": 1,
+          "red": 0.1921568661928177,
+          "colorSpace": "srgb",
+          "green": 0.45490196347236633,
+          "blue": 0.5607843399047852
+        },
+        {
+          "alpha": 1,
+          "colorSpace": "srgb",
+          "blue": 0.9058823585510254,
+          "red": 0.7686274647712708,
+          "green": 0.6549019813537598
+        },
+        {
+          "alpha": 1,
+          "colorSpace": "srgb",
+          "blue": 0.729411780834198,
+          "red": 0.9215686321258545,
+          "green": 0.7372549176216125
+        },
+        {
+          "alpha": 1,
+          "colorSpace": "srgb",
+          "blue": 0.95686274766922,
+          "red": 0.8784313797950745,
+          "green": 0.8705882430076599
+        }
+      ],
+      "foreground": {
+        "red": 0.8784313797950745,
+        "green": 0.8705882430076599,
+        "alpha": 1,
+        "blue": 0.95686274766922,
+        "colorSpace": "srgb"
+      },
+      "paletteGenerate": true,
+      "selectionForeground": {
+        "red": 0.8784313797950745,
+        "green": 0.8705882430076599,
+        "alpha": 1,
+        "blue": 0.95686274766922,
+        "colorSpace": "srgb"
+      },
+      "paletteHarmonious": true,
+      "paletteBase": {}
+    },
+    "createdAt": 817667308.822101,
+    "name": "iTerm2 Ioskeley Mono",
+    "appearance": "dark",
+    "id": "custom-ED4E24A2-2691-4ECB-B258-BEEDAEB25877"
+  },
+  {
+    "source": {
+      "itermFile": {
+        "fileName": "iTerm2 Ioskeley Mono.itermcolors"
+      }
+    },
+    "palette": {
+      "background": {
+        "red": 0.09803921729326245,
+        "green": 0.09019608050584793,
+        "alpha": 1,
+        "blue": 0.1411764770746231,
+        "colorSpace": "srgb"
+      },
+      "paletteOverrides": {},
+      "selectionBackground": {
+        "red": 0.16470588743686676,
+        "green": 0.1568627506494522,
+        "alpha": 1,
+        "blue": 0.21568627655506134,
+        "colorSpace": "srgb"
+      },
+      "cursorText": {
+        "red": 0.8784313797950745,
+        "green": 0.8705882430076599,
+        "alpha": 1,
+        "blue": 0.95686274766922,
+        "colorSpace": "srgb"
+      },
+      "cursor": {
+        "red": 0.3333333432674408,
+        "green": 0.3176470696926117,
+        "alpha": 1,
+        "blue": 0.4117647111415863,
+        "colorSpace": "srgb"
+      },
+      "ansi": [
+        {
+          "red": 0.14901961386203766,
+          "green": 0.13725490868091583,
+          "alpha": 1,
+          "blue": 0.22745098173618317,
+          "colorSpace": "srgb"
+        },
+        {
+          "red": 0.9215686321258545,
+          "green": 0.43529412150382996,
+          "alpha": 1,
+          "blue": 0.572549045085907,
+          "colorSpace": "srgb"
+        },
+        {
+          "red": 0.6117647290229797,
+          "green": 0.8117647171020508,
+          "alpha": 1,
+          "blue": 0.8470588326454163,
+          "colorSpace": "srgb"
+        },
+        {
+          "red": 0.9647058844566345,
+          "green": 0.7568627595901489,
+          "alpha": 1,
+          "blue": 0.46666666865348816,
+          "colorSpace": "srgb"
+        },
+        {
+          "red": 0.1921568661928177,
+          "green": 0.45490196347236633,
+          "alpha": 1,
+          "blue": 0.5607843399047852,
+          "colorSpace": "srgb"
+        },
+        {
+          "red": 0.7686274647712708,
+          "green": 0.6549019813537598,
+          "alpha": 1,
+          "blue": 0.9058823585510254,
+          "colorSpace": "srgb"
+        },
+        {
+          "red": 0.9215686321258545,
+          "green": 0.7372549176216125,
+          "alpha": 1,
+          "blue": 0.729411780834198,
+          "colorSpace": "srgb"
+        },
+        {
+          "red": 0.8784313797950745,
+          "green": 0.8705882430076599,
+          "alpha": 1,
+          "blue": 0.95686274766922,
+          "colorSpace": "srgb"
+        },
+        {
+          "alpha": 1,
+          "red": 0.4313725531101227,
+          "colorSpace": "srgb",
+          "green": 0.4156862795352936,
+          "blue": 0.5254902243614197
+        },
+        {
+          "alpha": 1,
+          "red": 0.9215686321258545,
+          "colorSpace": "srgb",
+          "green": 0.43529412150382996,
+          "blue": 0.572549045085907
+        },
+        {
+          "alpha": 1,
+          "red": 0.6117647290229797,
+          "colorSpace": "srgb",
+          "green": 0.8117647171020508,
+          "blue": 0.8470588326454163
+        },
+        {
+          "alpha": 1,
+          "red": 0.9647058844566345,
+          "colorSpace": "srgb",
+          "green": 0.7568627595901489,
+          "blue": 0.46666666865348816
+        },
+        {
+          "alpha": 1,
+          "red": 0.1921568661928177,
+          "colorSpace": "srgb",
+          "green": 0.45490196347236633,
+          "blue": 0.5607843399047852
+        },
+        {
+          "alpha": 1,
+          "colorSpace": "srgb",
+          "blue": 0.9058823585510254,
+          "red": 0.7686274647712708,
+          "green": 0.6549019813537598
+        },
+        {
+          "alpha": 1,
+          "colorSpace": "srgb",
+          "blue": 0.729411780834198,
+          "red": 0.9215686321258545,
+          "green": 0.7372549176216125
+        },
+        {
+          "alpha": 1,
+          "colorSpace": "srgb",
+          "blue": 0.95686274766922,
+          "red": 0.8784313797950745,
+          "green": 0.8705882430076599
+        }
+      ],
+      "foreground": {
+        "red": 0.8784313797950745,
+        "green": 0.8705882430076599,
+        "alpha": 1,
+        "blue": 0.95686274766922,
+        "colorSpace": "srgb"
+      },
+      "paletteGenerate": true,
+      "selectionForeground": {
+        "red": 0.8784313797950745,
+        "green": 0.8705882430076599,
+        "alpha": 1,
+        "blue": 0.95686274766922,
+        "colorSpace": "srgb"
+      },
+      "paletteHarmonious": true,
+      "paletteBase": {}
+    },
+    "createdAt": 817667377.9917951,
+    "name": "iTerm2 Ioskeley Mono (Light)",
+    "appearance": "light",
+    "id": "custom-03AD981B-1A53-4F94-B9FA-D4DA3081BE06"
+  }
+]
