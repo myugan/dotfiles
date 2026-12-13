@@ -161,7 +161,7 @@ rex_app_running() {
 }
 
 step_rex() {
-  log "Rex (init.lua resume rules, Ioskeley Mono / Rosé Pine theme)"
+  log "Rex (init.lua resume rules, Ioskeley Mono / Rosé Pine theme and font)"
   backup_and_copy "$REPO_ROOT/rex/init.lua" "$HOME/.config/rex/init.lua"
   backup_and_copy "$REPO_ROOT/rex/themes" "$HOME/.config/rex/themes"
   if command -v rex >/dev/null 2>&1; then
@@ -182,7 +182,16 @@ step_rex() {
   defaults write com.superlogical.rex Workspace.darkThemeID custom-ED4E24A2-2691-4ECB-B258-BEEDAEB25877
   defaults write com.superlogical.rex Workspace.lightThemeID custom-03AD981B-1A53-4F94-B9FA-D4DA3081BE06
   defaults write com.superlogical.rex Workspace.inactivePaneFadeMode both
-  echo "theme imported — launch Rex"
+  # Typography and palette as in the iTerm2 "Ioskeley Mono" profile: Ioskeley Mono 12pt,
+  # no ligatures, xterm's standard colors 16-255 instead of ones generated from the theme.
+  defaults write com.superlogical.rex Workspace.terminalFontName -string "IoskeleyMonoTerm Nerd Font Mono"
+  defaults write com.superlogical.rex Workspace.terminalFontStyle -string Regular
+  defaults write com.superlogical.rex Workspace.terminalFontPointSize -float 12
+  defaults write com.superlogical.rex Workspace.terminalAllowsLigatures -bool false
+  defaults write com.superlogical.rex Workspace.darkUsesExtendedThemePalette -bool false
+  defaults write com.superlogical.rex Workspace.lightUsesExtendedThemePalette -bool false
+  step_fonts   # the Ioskeley Mono font above
+  echo "theme + font imported — launch Rex"
 }
 
 step_obsidian() {
