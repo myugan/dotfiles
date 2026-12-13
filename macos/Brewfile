@@ -56,6 +56,8 @@ cask "font-commissioner"
 # Apps (installed manually on this machine, not yet via brew --
 # added here so a fresh machine can get them in one `brew bundle`)
 cask "adobe-acrobat-reader"
+# i3-like tiling window manager (config: ../aerospace/aerospace.toml)
+cask "aerospace"
 cask "calibre"
 cask "cursor"
 cask "discord"

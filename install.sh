@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Bootstraps a fresh Mac from this repo's macos/, zsh/, git/, nvim/, iterm2/, rex/,
-# obsidian/, omp/ directories. Safe to re-run: existing files are backed up with a
+# Bootstraps a fresh Mac from this repo's macos/, zsh/, git/, nvim/, aerospace/, iterm2/,
+# rex/, obsidian/, omp/ directories. Safe to re-run: existing files are backed up with a
 # timestamp suffix before being overwritten, never silently clobbered.
 #
 # Usage: ./install.sh [step ...]
@@ -91,6 +91,16 @@ step_nvim() {
   log "nvim (NvChad-based)"
   backup_and_copy "$REPO_ROOT/nvim" "$HOME/.config/nvim"
   echo "plugins + LSPs auto-install on first nvim launch"
+}
+
+step_aerospace() {
+  log "AeroSpace (tiling WM, ctrl+cmd binds that stay clear of nvim)"
+  backup_and_copy "$REPO_ROOT/aerospace/aerospace.toml" "$HOME/.config/aerospace/aerospace.toml"
+  if command -v aerospace >/dev/null 2>&1; then
+    aerospace reload-config --no-gui || warn "reload failed — config error above, or AeroSpace not running (it loads the config when it starts)"
+  else
+    warn "aerospace not on PATH — run ./install.sh brewfile, then: ./install.sh aerospace"
+  fi
 }
 
 iterm2_running() {
@@ -285,7 +295,7 @@ step_macos_defaults() {
   killall Dock >/dev/null 2>&1 || true
 }
 
-ALL_STEPS=(xcode_clt homebrew brewfile fonts zsh git nvim iterm2 rex obsidian omp macos_defaults)
+ALL_STEPS=(xcode_clt homebrew brewfile fonts zsh git nvim aerospace iterm2 rex obsidian omp macos_defaults)
 
 # Every MCP config omp reads (its own plus the other tools it imports from), and omp's
 # MCP settings. No step writes them; the run ends by proving that.

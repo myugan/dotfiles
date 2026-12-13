@@ -12,7 +12,7 @@ cd ~/dotfiles
 ./install.sh
 ```
 
-Runs everything: Xcode CLT check, Homebrew, `brew bundle` (CLI tools, fonts, apps, VS Code extensions), fonts, zsh/Oh My Zsh/Powerlevel10k, git config + GPG pinentry, nvim, iTerm2 profile, Obsidian vaults, macOS defaults. Existing files are backed up with a timestamp suffix, never silently overwritten.
+Runs everything: Xcode CLT check, Homebrew, `brew bundle` (CLI tools, fonts, apps, VS Code extensions), fonts, zsh/Oh My Zsh/Powerlevel10k, git config + GPG pinentry, nvim, AeroSpace (`../aerospace/aerospace.toml`; keymap at its top), iTerm2 profile, Obsidian vaults, macOS defaults. Existing files are backed up with a timestamp suffix, never silently overwritten.
 
 Run it from **Terminal.app**, not iTerm2: the iTerm2 step has to quit iTerm2 to import its profile, so it skips itself inside iTerm2 (re-run `./install.sh iterm2` from Terminal.app afterwards).
 
