@@ -147,7 +147,7 @@ if [ -f '/Users/yuga/google-cloud-sdk/completion.zsh.inc' ]; then . '/Users/yuga
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 export PATH=$PATH:/Users/yuga/.iximiuz/labctl/bin
-source <(labctl completion zsh)
+(( $+commands[labctl] )) && source <(labctl completion zsh)
 # Added by Kiro CLI
 case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="${PATH:+$PATH:}$HOME/.local/bin" ;; esac
 
