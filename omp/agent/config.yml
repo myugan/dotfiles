@@ -2,7 +2,6 @@ setupVersion: 3
 modelRoles:
   default: anthropic/claude-opus-5-5:high
 symbolPreset: nerd
-hideThinkingBlock: true
 composer:
   shape: claude
 theme:
@@ -28,6 +27,9 @@ statusLine:
 memory:
   backend: mnemopi
 secrets:
-  enabled: true
+  enabled: on
 extensionRenderers:
   assistantText: true
+autolearn:
+  enabled: true
+hideThinkingBlock: true
