@@ -47,7 +47,7 @@ Then, for the Rosé Pine colors, quit iTerm2 and run this from **Terminal.app** 
 
 The active omp theme, `terminal`, has no colors of its own: it uses the terminal's ANSI palette, so omp looks Rosé Pine only when the iTerm2 profile does. `./install.sh iterm2` imports the **Ioskeley Mono** profile with Rosé Pine (light and dark mode) and makes it the default profile. If iTerm2 still opens with the `Default` profile and no `rose-pine` preset, the import did not run; re-run it from Terminal.app with iTerm2 quit.
 
-`omp_theme` copies `agent/themes/*.json`, `agent/extensions/emphasis.ts` and `agent/emphasis.LICENSE`, then sets only the look keys with `omp config set`: `theme`, `symbolPreset`, `composer.shape`, `statusLine`, `extensionRenderers.assistantText`. Your model, memory and secrets settings, `models.yml`, skills and MCP servers stay as they are. It also runs `./install.sh fonts`, so the Nerd Font that `symbolPreset: nerd` and the pill icons need is installed.
+`omp_theme` copies `agent/themes/*.json`, `agent/extensions/emphasis.ts` and `agent/emphasis.LICENSE`, then sets only the look keys with `omp config set`: `theme`, `symbolPreset`, `composer.shape`, `statusLine`, `hideThinkingBlock` (reasoning starts hidden; Ctrl+T toggles it), `extensionRenderers.assistantText`. Your model, memory and secrets settings, `models.yml`, skills and MCP servers stay as they are. It also runs `./install.sh fonts`, so the Nerd Font that `symbolPreset: nerd` and the pill icons need is installed.
 
 Pills are rounded with icons by default. For the square, icon-free pills from `../zsh/.zshrc`, add to your shell rc:
 

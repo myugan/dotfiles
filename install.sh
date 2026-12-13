@@ -260,6 +260,7 @@ step_omp_theme() {
   omp config set statusLine.leftSegments '["pi","vim","model","mode","path","git","pr"]'
   omp config set statusLine.rightSegments '["session_name","token_in","token_out","cost","context_pct"]'
   omp config set statusLine.sessionAccent false
+  omp config set hideThinkingBlock true   # reasoning starts hidden; Ctrl+T shows it
   omp config set extensionRenderers.assistantText true   # emphasis.ts draws pills only with this on
   step_fonts   # symbolPreset nerd needs a Nerd Font in the terminal
   warn "omp's 'terminal' theme takes its colors from the terminal: for Rosé Pine + Ioskeley Mono, open Terminal.app and run ./install.sh iterm2"
