@@ -4,6 +4,8 @@ tap "can1357/tap"
 brew "awscli"
 # Play, record, convert, and stream select audio and video codecs
 brew "ffmpeg"
+# GitHub command-line tool
+brew "gh"
 # Interpreter for PostScript and PDF
 brew "ghostscript"
 # GNU Privacy Guard (OpenPGP)
