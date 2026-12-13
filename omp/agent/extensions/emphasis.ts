@@ -31,11 +31,15 @@ export interface Palette {
 	roundCaps?: boolean;
 }
 
-/** Minimal slice of Pi's Theme used to build a palette. */
+/** Minimal slice of omp's Theme (`@oh-my-pi/pi-tui/theme/contract`) used to build a palette. */
 export interface ThemeLike {
 	fg(color: never, text: string): string;
-	getFgAnsi(color: never): string;
-	getBgAnsi(color: never): string;
+	bg(color: never, text: string): string;
+}
+
+/** The escape a theme call opens with: what it writes before a sentinel character. */
+function opening(paint: (text: string) => string): string {
+	return paint("\u0000").split("\u0000")[0];
 }
 
 /** Each tone's words. `core` are the words agents are told to write; `also` are accepted and colored the same. */
@@ -123,19 +127,20 @@ const solid = (code: number) => ({ label: `\x1b[${code}m\x1b[7m`, cap: `\x1b[${c
 export function createPalette(theme: ThemeLike, boldColor = "mdLink"): Palette {
 	const fg = (name: string) => (text: string) => theme.fg(name as never, text);
 	const tone = (labelFg: string, bg: string) => {
-		// omp themes have no `searchMatchBg` and getBgAnsi throws for unknown names.
+		const fgAnsi = (name: string) => opening((text) => theme.fg(name as never, text));
+		// omp themes have no `searchMatchBg`; an unknown name may throw or paint nothing.
 		let bgAnsi: string | undefined;
 		try {
-			bgAnsi = theme.getBgAnsi(bg as never);
+			bgAnsi = opening((text) => theme.bg(bg as never, text));
 		} catch {
 			bgAnsi = undefined;
 		}
 		// A theme without that panel color draws the pill in reverse video: the tone's color becomes the background.
 		if (!bgAnsi || /^\x1b\[49m$/.test(bgAnsi)) {
-			const fgAnsi = theme.getFgAnsi((labelFg === "text" ? "accent" : labelFg) as never);
-			return { label: `${fgAnsi}\x1b[7m`, cap: fgAnsi };
+			const toneFg = fgAnsi(labelFg === "text" ? "accent" : labelFg);
+			return { label: `${toneFg}\x1b[7m`, cap: toneFg };
 		}
-		return { label: bgAnsi + theme.getFgAnsi(labelFg as never), cap: bgToFg(bgAnsi) };
+		return { label: bgAnsi + fgAnsi(labelFg), cap: bgToFg(bgAnsi) };
 	};
 	return {
 		bold: fg(boldColor),
