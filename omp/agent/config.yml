@@ -33,3 +33,8 @@ extensionRenderers:
 autolearn:
   enabled: true
 hideThinkingBlock: true
+browser:
+  relay: true
+  relayBrowser: chrome
+display:
+  toolActivity: concise
