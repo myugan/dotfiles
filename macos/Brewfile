@@ -80,7 +80,6 @@ cask "utm"
 cask "visual-studio-code"
 cask "vlc"
 cask "whatsapp"
-cask "zoom"
 
 vscode "anysphere.remote-ssh"
 vscode "hashicorp.terraform"
